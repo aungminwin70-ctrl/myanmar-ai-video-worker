@@ -4,6 +4,8 @@ FROM node:20-bookworm-slim
 RUN apt-get update && apt-get install -y \
     ffmpeg \
     python3 \
+    fonts-noto-core \
+    fonts-noto-extra \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
@@ -20,4 +22,3 @@ ENV PORT=10000
 EXPOSE 10000
 
 CMD ["npm", "start"]
-
